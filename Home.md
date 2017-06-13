@@ -1,2 +1,2 @@
-# Welcome to the from-object-to-icf wiki
+# from-object-to-icf wiki
 
