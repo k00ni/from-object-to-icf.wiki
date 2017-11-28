@@ -1,5 +1,3 @@
-# Related work about barriers
-
 I think that usage of the term `barrier` implies a negative point of view. That means, that for instance a stairway is per se a barrier for some people. This pre-declaration of what is a barrier and what not, avoids or even prevents a neutral view of the topic. In the following i present different works about the concept `barrier`.
 
 ## Kramer and Fuchs (2010)
