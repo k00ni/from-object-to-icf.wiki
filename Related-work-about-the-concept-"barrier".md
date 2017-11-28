@@ -13,7 +13,14 @@ In a study, Friedrichsen and Konerding  (2004) define 3 types of barriers:
 
 ## Hammerl (2011)
 
-The topic of Hammerl's thesis is about barriers in rail. He argues, that barriers can be useful to increase the safety of passengers. For instance, the closed structure of a rail wagon prevents people from falling out while driving.
+The topic of Hammerl's thesis is about barriers in rail. He argues, that barriers can be useful to increase the safety of passengers. For instance, the closed structure of a rail wagon prevents people from falling out while driving. He defines 4 categories of barriers (p. 102):
+
+1. Physical barrier systems - They block movement by passengers, for instance.
+2. Functional barrier systems - They have certain requirements a user has to met, before an action can be started. For instance a door lock switch.
+3. Symbolic barrier systems - They act indirect by requiring interpretation by humans. For instance warning signs.
+4. Immaterial barrier systems - They have no physical form and "work" only, if people know about them and approve. For instance rules.
+
+Hammerl shows that barriers can be used to do good. I wanted to show that barriers can be used to actually help people.
 
 ## Summary
 
